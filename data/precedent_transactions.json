@@ -1,0 +1,519 @@
+{
+  "meta": {
+    "purpose": "Precedent M&A transactions for the valuation of Horizon Therapeutics plc in the Amgen acquisition announced 2022-12-12",
+    "units_financials": "USD millions",
+    "units_per_share": "USD actual",
+    "units_premiums": "decimal (0.479 = 47.9%)",
+    "ebitda_definition": "EBITDA = GAAP operating income + depreciation and amortisation taken from the cash flow statement. Applied identically to all six targets. LTM built as (last full fiscal year) + (year-to-date current year) - (year-to-date prior year) from the target's own SEC XBRL facts.",
+    "compiled_on": "2026-07-28"
+  },
+  "transactions": [
+    {
+      "announced": "2020-12-12",
+      "closed": "2021-07-21",
+      "acquirer": "AstraZeneca PLC",
+      "target": "Alexion Pharmaceuticals, Inc.",
+      "target_ticker": "ALXN",
+      "consideration": "Cash and stock: $60.00 in cash plus 2.1243 AstraZeneca ADSs for each Alexion share; implied $175.00 per share",
+      "pct_cash": 0.343,
+      "equity_value": 39000.0,
+      "enterprise_value": 39295.0,
+      "target_net_debt": 295.0,
+      "target_net_debt_as_of": "2020-09-30",
+      "offer_per_share": 175.0,
+      "unaffected_price": 120.98,
+      "unaffected_date": "2020-12-11",
+      "premium_unaffected": 0.4465,
+      "premium_1day": 0.4465,
+      "premium_note": "Announced Saturday 12 Dec 2020; 11 Dec 2020 was both the last trading day before announcement AND the unaffected date - no leak was reported, so the two premiums are identical. AstraZeneca stated 'approximately 45%' and a 43% premium to the 30-day VWAP of $122.04.",
+      "ltm_period": "LTM ended 2020-09-30",
+      "ltm_revenue": 5862.4,
+      "ltm_ebitda": 896.1,
+      "ltm_ebitda_basis": "GAAP operating income (551.2) + D&A per cash flow statement (344.9). Built as FY2019 + 9M2020 - 9M2019.",
+      "ltm_ebitda_ex_impairment": 2949.4,
+      "ltm_ebitda_ex_impairment_note": "Adds back the $2,053.3M impairment of intangible assets (excluding goodwill) recorded in Q2 2020 (us-gaap:ImpairmentOfIntangibleAssetsExcludingGoodwill, 2020-04-01 to 2020-06-30). Without this add-back the headline EV/EBITDA is not economically meaningful.",
+      "ev_revenue": 6.7,
+      "ev_ebitda": 43.85,
+      "ev_ebitda_ex_impairment": 13.32,
+      "competitive_process": "No competing bidder or auction was reported. AstraZeneca negotiated bilaterally. The relevant pressure was activist: Elliott Management had publicly pushed Alexion to explore a sale from 2017 and intensified in May 2020, and press reporting states Alexion asked AstraZeneca to raise its offer several times before agreement. Treat as a negotiated single-bidder deal with activist pressure, not a contested auction.",
+      "rationale": "Gave AstraZeneca an immediate, high-margin rare-disease/complement franchise (SOLIRIS, ULTOMIRIS) and diversified it away from oncology and respiratory.",
+      "sources": [
+        "AstraZeneca press release, 'AstraZeneca to acquire Alexion, accelerating the Company's strategic and financial development', 12 Dec 2020, https://www.astrazeneca.com/media-centre/press-releases/2020/astrazeneca-to-acquire-alexion.html",
+        "Alexion Pharmaceuticals SEC XBRL companyfacts, CIK 0000899866 (FY2019 10-K, Q3 2019 10-Q, Q3 2020 10-Q)",
+        "Fierce Pharma, 'Alexion asked AstraZeneca to up its buyout offer multiple times'; Boston Globe, 15 May 2020, on Elliott Management's push for a sale"
+      ]
+    },
+    {
+      "announced": "2018-05-08",
+      "closed": "2019-01-08",
+      "acquirer": "Takeda Pharmaceutical Company Limited",
+      "target": "Shire plc",
+      "target_ticker": "SHPG (Nasdaq ADS) / SHP (LSE)",
+      "consideration": "Cash and stock: $30.33 in cash plus either 0.839 new Takeda shares or 1.678 Takeda ADSs for each Shire share; implied GBP 49.01 per Shire share",
+      "pct_cash": 0.4438,
+      "equity_value": 64147.0,
+      "enterprise_value": 82350.2,
+      "target_net_debt": 18203.2,
+      "target_net_debt_as_of": "2018-03-31",
+      "offer_per_share": 68.34,
+      "unaffected_price": 41.57,
+      "unaffected_date": "2018-03-23",
+      "premium_unaffected": 0.644,
+      "premium_1day": 0.271,
+      "premium_note": "Rule 2.7 announcement states an illustrative premium of 64.4% to the closing price of GBP 29.81 per Shire share on 23 March 2018, the last business day before rumours of Takeda's possible interest, and 56.2% to the GBP 31.37 30-day VWAP to that date. USD figures converted at the GBP:USD 1.3945 rate stated in the Rule 2.7 announcement alongside the GBP 49.01 value (23 April 2018 basis). The 27.1% 1-day premium is to the 4 May 2018 London close and comes from press coverage, not the announcement.",
+      "ltm_period": "LTM ended 2018-03-31",
+      "ltm_revenue": 15354.0,
+      "ltm_ebitda": 5053.9,
+      "ltm_ebitda_basis": "GAAP operating income (2,652.4) + D&A per cash flow statement (2,401.5). Built as FY2017 + Q1 2018 - Q1 2017.",
+      "ltm_ebitda_ex_impairment": 5501.3,
+      "ltm_ebitda_ex_impairment_note": "Adds back LTM intangible impairments of $447.4M (indefinite-lived: FY2017 289.9 + Q1 2018 137.5 - Q1 2017 0.0; finite-lived: FY2017 20.0).",
+      "ev_revenue": 5.36,
+      "ev_ebitda": 16.29,
+      "ev_ebitda_ex_impairment": 14.97,
+      "competitive_process": "Genuinely contested on price, though only one bidder made a firm offer. Takeda made five successive proposals between late March and 24 April 2018, each rejected until the fifth. Allergan plc publicly confirmed on 19 April 2018 that it was in the early stages of considering an offer for Shire and withdrew the same day, so there was a brief second interested party. Shire's board extended the Rule 2.6 put-up-or-shut-up deadline to 8 May 2018 to extract the final terms.",
+      "rationale": "Transformed Takeda into a top-10 global pharma with scale in rare disease, haematology, immunology and neuroscience, and shifted its revenue mix decisively toward the US.",
+      "sources": [
+        "Takeda/Shire Rule 2.7 firm offer announcement, 8 May 2018, filed as Ex-99.1 to Shire plc Form 8-K, acc. 0000950103-18-006041, https://www.sec.gov/Archives/edgar/data/936402/000095010318006041/dp90879_9901.htm",
+        "Shire plc SEC XBRL companyfacts, CIK 0000936402 (FY2017 10-K, Q1 2017 10-Q, Q1 2018 10-Q)",
+        "Reuters / TheStreet coverage of the 8 May 2018 announcement: '\u00a349.01 per share, a 27.1% premium to their Friday closing level' (Friday = 4 May 2018; 7 May 2018 was a UK bank holiday)",
+        "Allergan plc statement of 19 April 2018 confirming and then ending consideration of an offer for Shire"
+      ]
+    },
+    {
+      "announced": "2019-01-03",
+      "closed": "2019-11-20",
+      "acquirer": "Bristol-Myers Squibb Company",
+      "target": "Celgene Corporation",
+      "target_ticker": "CELG",
+      "consideration": "Cash and stock plus CVR: $50.00 in cash plus 1.000 BMS share for each Celgene share (stated value $102.43 based on the BMS close of $52.43 on 2 Jan 2019), plus one tradeable Contingent Value Right paying $9.00 on FDA approval of all three of ozanimod, liso-cel and ide-cel by specified dates",
+      "pct_cash": 0.488,
+      "equity_value": 74000.0,
+      "enterprise_value": 89430.0,
+      "target_net_debt": 15430.0,
+      "target_net_debt_as_of": "2018-09-30",
+      "offer_per_share": 102.43,
+      "unaffected_price": null,
+      "unaffected_date": "2019-01-02",
+      "premium_unaffected": 0.54,
+      "premium_1day": 0.54,
+      "premium_note": "BMS stated 'approximately 54 percent premium' to the Celgene close on 2 Jan 2019 and 'approximately 51 percent' to the 30-day VWAP. BMS did not print Celgene's closing price; back-solving $102.43 at 54% implies roughly $66.5. Set to null rather than asserted. The $102.43 excludes the CVR; at the full $9.00 CVR value the headline would be $111.43. Announced pre-market on 3 Jan 2019, so 2 Jan 2019 is both the 1-day-prior and the unaffected close.",
+      "ltm_period": "LTM ended 2018-09-30",
+      "ltm_revenue": 14727.0,
+      "ltm_ebitda": 5162.0,
+      "ltm_ebitda_basis": "GAAP operating income (4,582.0) + D&A (depreciation 470.0-355.0 basis plus amortization of intangibles; total 580.0) per cash flow statement. Built as FY2017 + 9M2018 - 9M2017.",
+      "ltm_ebitda_ex_impairment": 6820.0,
+      "ltm_ebitda_ex_impairment_note": "Adds back LTM asset impairment charges of $1,658.0M (FY2017 1,679.0 + 9M2018 30.0 - 9M2017 51.0), dominated by the Q4 2017 write-off of the GED-0301 (mongersen) programme.",
+      "ev_revenue": 6.07,
+      "ev_ebitda": 17.32,
+      "ev_ebitda_ex_impairment": 13.11,
+      "competitive_process": "Not a contested auction. BMS approached Celgene and the two negotiated bilaterally; no rival bidder emerged before or after announcement. The contest that did occur was with BMS's own shareholders - Starboard Value ran a public campaign against the deal and Wellington Management publicly opposed it - and the deal was carried at the BMS shareholder vote on 12 April 2019.",
+      "rationale": "Combined two large commercial oncology/haematology franchises and gave BMS a deep late-stage pipeline to offset the looming Revlimid patent cliff.",
+      "sources": [
+        "Bristol-Myers Squibb press release, 'Bristol-Myers Squibb to Acquire Celgene to Create a Premier Innovative Biopharma Company', 3 Jan 2019",
+        "Celgene Corporation SEC XBRL companyfacts, CIK 0000816284 (FY2017 10-K, Q3 2017 10-Q, Q3 2018 10-Q)",
+        "Starboard Value 13D/public letters to BMS shareholders, Feb-Mar 2019"
+      ]
+    },
+    {
+      "announced": "2019-06-25",
+      "closed": "2020-05-08",
+      "acquirer": "AbbVie Inc.",
+      "target": "Allergan plc",
+      "target_ticker": "AGN",
+      "consideration": "Cash and stock: $120.30 in cash plus 0.8660 AbbVie shares for each Allergan share; stated value $188.24 per share based on the AbbVie close of $78.45 on 24 Jun 2019",
+      "pct_cash": 0.639,
+      "equity_value": 63000.0,
+      "enterprise_value": 84742.2,
+      "target_net_debt": 21742.2,
+      "target_net_debt_as_of": "2019-03-31",
+      "offer_per_share": 188.24,
+      "unaffected_price": null,
+      "unaffected_date": "2019-06-24",
+      "premium_unaffected": 0.45,
+      "premium_1day": 0.45,
+      "premium_note": "AbbVie stated a '45% premium to the closing price of Allergan's shares on 24 Jun 2019' but did not print the Allergan closing price; back-solving implies roughly $129.8. Set to null rather than asserted. Announced pre-market on 25 Jun 2019 and no leak was reported, so 1-day-prior and unaffected are the same date.",
+      "ltm_period": "LTM ended 2019-03-31",
+      "ltm_revenue": 15712.4,
+      "ltm_ebitda": -1461.0,
+      "ltm_ebitda_basis": "GAAP operating income (-7,902.8) + D&A (depreciation 6,441.8 including amortization of intangibles) per cash flow statement. Built as FY2018 + Q1 2019 - Q1 2018. Negative, therefore NM.",
+      "ltm_ebitda_ex_impairment": null,
+      "ltm_ebitda_ex_impairment_note": "Not computed. Allergan's LTM operating loss is driven by goodwill impairments (FY2018 $2,841.1M plus Q1 2019 $2,467.0M) together with indefinite- and finite-lived intangible impairments that are not cleanly separable from the same XBRL tags across the exact LTM window. Rather than assemble a partly-guessed add-back, this is left null and flagged.",
+      "ev_revenue": 5.39,
+      "ev_ebitda": null,
+      "ev_ebitda_ex_impairment": null,
+      "competitive_process": "Not a contested auction. AbbVie and Allergan negotiated bilaterally. Allergan had been under activist pressure (Appaloosa and Senator Investment Group had pushed in 2018-2019 to split the chairman/CEO roles and consider a breakup) but no rival bidder was reported.",
+      "rationale": "Bought AbbVie a large, cash-generative aesthetics and specialty franchise (BOTOX) to diversify away from HUMIRA ahead of US biosimilar entry.",
+      "sources": [
+        "AbbVie press release, 'AbbVie to Acquire Allergan in Transformative Move for Both Companies', 25 Jun 2019, https://news.abbvie.com/2019-06-25-AbbVie-to-Acquire-Allergan-in-Transformative-Move-for-Both-Companies",
+        "Allergan plc SEC XBRL companyfacts, CIK 0001578845 (FY2018 10-K, Q1 2018 10-Q, Q1 2019 10-Q)"
+      ]
+    },
+    {
+      "announced": "2021-02-03",
+      "closed": "2021-05-05",
+      "acquirer": "Jazz Pharmaceuticals plc",
+      "target": "GW Pharmaceuticals plc",
+      "target_ticker": "GWPH",
+      "consideration": "Cash and stock: $200.00 in cash plus $20.00 in Jazz ordinary shares for each GW American Depositary Share (1 ADS = 12 ordinary shares); $220.00 per ADS",
+      "pct_cash": 0.909,
+      "equity_value": 7200.0,
+      "enterprise_value": 6719.7,
+      "target_net_debt": -480.3,
+      "target_net_debt_as_of": "2020-09-30",
+      "offer_per_share": 220.0,
+      "unaffected_price": 146.25,
+      "unaffected_date": "2021-02-02",
+      "premium_unaffected": 0.5043,
+      "premium_1day": 0.5043,
+      "premium_note": "Jazz stated 'a premium of approximately 50 percent over GW's closing stock price on February 2, 2021, of $146.25 and 60 percent over GW's 30-day volume weighted average price of $137.17'. Announced pre-market 3 Feb 2021; no leak reported, so unaffected = 1-day-prior. Per-ADS basis throughout.",
+      "ltm_period": "LTM ended 2020-09-30",
+      "ltm_revenue": 488.1,
+      "ltm_ebitda": -37.8,
+      "ltm_ebitda_basis": "GAAP operating loss (-49.1) + D&A per cash flow statement (11.3). Built as FY2019 + 9M2020 - 9M2019. Negative, therefore NM.",
+      "ltm_ebitda_ex_impairment": null,
+      "ltm_ebitda_ex_impairment_note": "No material impairments; EBITDA is negative because GW was still scaling EPIDIOLEX. No add-back is appropriate.",
+      "ev_revenue": 13.77,
+      "ev_ebitda": null,
+      "ev_ebitda_ex_impairment": null,
+      "competitive_process": "NO rival bidder, but a hard-fought seven-month bilateral negotiation, verified from GW's merger proxy. Jazz approached unsolicited at $172.00 per ADS on 8 July 2020 and was rejected; GW's board resolved it would not re-engage below $200.00 per ADS. Jazz went to $187.00 (13 Aug 2020), reiterated $187.00 (11 Sep 2020), then $205.00 (1 Dec 2020, a 46% premium to the $139.92 close on 30 Nov 2020). GW's CEO told Jazz on 15 Dec 2020 that $215.00 would not be acceptable but that the board would likely support $220.00, which is where it landed - a 28% lift from the opening bid, extracted entirely by the seller. No market check was run: the board reviewed whether other parties might be interested and Goldman Sachs and Centerview advised that there were few third parties likely both to be interested in and able to complete an acquisition of GW. So: price competition without bidder competition.",
+      "rationale": "Gave Jazz a fast-growing, patent-protected rare-epilepsy franchise (EPIDIOLEX) and diversified it away from its Xyrem oxybate base ahead of generic entry.",
+      "sources": [
+        "Jazz Pharmaceuticals / GW Pharmaceuticals joint press release, 3 Feb 2021, filed as Ex-99.1 to GW Pharmaceuticals Form 8-K, acc. 0001193125-21-043368, https://www.sec.gov/Archives/edgar/data/1351288/000119312521043368/d134604dex991.htm",
+        "GW Pharmaceuticals DEFM14A filed 2021-03-15, acc. 0001193125-21-081425, 'Background of the Merger', https://www.sec.gov/Archives/edgar/data/1351288/000119312521081425/d320586ddefm14a.htm",
+        "GW Pharmaceuticals plc SEC XBRL companyfacts, CIK 0001351288 (FY2019 10-K, FY2020 10-K, Q3 2019 10-Q, Q3 2020 10-Q)"
+      ]
+    },
+    {
+      "announced": "2022-08-08",
+      "closed": "2022-10-05",
+      "acquirer": "Pfizer Inc.",
+      "target": "Global Blood Therapeutics, Inc.",
+      "target_ticker": "GBT",
+      "consideration": "100% cash: $68.50 per share",
+      "pct_cash": 1.0,
+      "equity_value": 5786.7,
+      "enterprise_value": 5470.5,
+      "target_net_debt": -316.2,
+      "target_net_debt_as_of": "2022-06-30",
+      "offer_per_share": 68.5,
+      "unaffected_price": 33.93,
+      "unaffected_date": "2022-08-03",
+      "premium_unaffected": 1.0189,
+      "premium_1day": 0.073,
+      "premium_note": "The unaffected price is taken directly from GBT's own merger proxy, which repeatedly defines it as the closing price of $33.93 on 3 August 2022, 'the last trading day that closed prior to public market speculation regarding a potential sale of the Company', and states that the $68.50 price represented a 102% premium to it. The leak then ran over two sessions: the stock closed at roughly $48.00 on 4 August (implied by the 42.7% premium reported in press coverage) and roughly $63.84 on 5 August (implied by the 7.3% premium), the Wall Street Journal having published its 'advanced negotiations' article on the morning of 5 August. Pfizer's own release quoted no premium. This is by far the most leak-distorted deal in the set - 102% to unaffected against 7.3% to the 1-day-prior close - and is the single clearest demonstration of why the two must never be conflated.",
+      "ltm_period": "LTM ended 2022-06-30",
+      "ltm_revenue": 234.9,
+      "ltm_ebitda": -293.2,
+      "ltm_ebitda_basis": "GAAP operating loss (-299.2) + D&A per cash flow statement (6.1). Built as FY2021 + H1 2022 - H1 2021. Negative, therefore NM.",
+      "ltm_ebitda_ex_impairment": null,
+      "ltm_ebitda_ex_impairment_note": "No material impairments; GBT was loss-making while launching OXBRYTA. No add-back is appropriate.",
+      "ev_revenue": 23.29,
+      "ev_ebitda": null,
+      "ev_ebitda_ex_impairment": null,
+      "competitive_process": "YES - a genuine three-way auction, verified from GBT's merger proxy. Three bidders (Pfizer plus two parties anonymised as Company A and Company B) submitted nine proposals between 6 June and 5 August 2022. Company A opened unsolicited at $55.00 (6 Jun, a 111% premium to the $26.11 close on 3 Jun) and went $60.00 (29 Jun), $61.50 (5 Aug), $65.00 (revised 5 Aug). Company B bid $50.50 (12 Jul) and $58.00 (22 Jul) and then failed to submit a final offer or a draft merger agreement on 5 Aug. Pfizer entered late and low at $53.00 (11 Jul), went to $67.50 (5 Aug) and finished at $68.50 (revised 5 Aug), winning by $3.50 over Company A. The bidding lifted the price 25% above the opening unsolicited bid and 160% above the undisturbed share price. Deal protection: $217M company termination fee (3.75% of transaction equity value) and $326M reverse termination fee (5.625%). This is the closest structural analogue in the set to the Horizon process - unsolicited approach, targeted multi-party check, leak, best-and-final round.",
+      "rationale": "Bought Pfizer a marketed sickle-cell disease franchise (OXBRYTA) plus inclacumab and GBT-601, establishing a rare-haematology position.",
+      "sources": [
+        "Pfizer press release, 'Pfizer to Acquire Global Blood Therapeutics for $5.4 Billion to Enhance Presence in Rare Hematology', 8 Aug 2022, https://www.pfizer.com/news/press-release/press-release-detail/pfizer-acquire-global-blood-therapeutics-54-billion-enhance",
+        "Global Blood Therapeutics DEFM14A filed 2022-08-29, acc. 0001140361-22-031170, 'Background of the Merger', https://www.sec.gov/Archives/edgar/data/1629137/000114036122031170/ny20005024x2_defm14a.htm",
+        "Global Blood Therapeutics SEC XBRL companyfacts, CIK 0001629137 (FY2021 10-K, Q2 2021 10-Q, Q2 2022 10-Q)",
+        "Reuters/CNBC coverage of the 8 Aug 2022 announcement reporting a 7.3% premium to the 5 Aug 2022 close and 42.7% to the 4 Aug 2022 close, the last close before the Wall Street Journal reported Pfizer was in advanced talks"
+      ]
+    }
+  ],
+  "statistics": {
+    "ev_revenue": {
+      "min": 5.36,
+      "p25": 5.56,
+      "median": 6.38,
+      "mean": 10.1,
+      "p75": 12.0,
+      "max": 23.29,
+      "n": 6,
+      "excluded": [],
+      "note": "All six transactions. Wide dispersion because GW and GBT were early-commercial, high-growth, pipeline-weighted stories priced far above the large commercial targets."
+    },
+    "ev_revenue_commercial_scale_only": {
+      "min": 5.36,
+      "p25": 5.38,
+      "median": 5.73,
+      "mean": 5.88,
+      "p75": 6.23,
+      "max": 6.7,
+      "n": 4,
+      "excluded": [
+        "Jazz/GW Pharmaceuticals (13.77x)",
+        "Pfizer/Global Blood Therapeutics (22.99x)"
+      ],
+      "note": "Restricted to the four large, established commercial targets (Alexion, Shire, Celgene, Allergan). This is the more defensible read-across for Horizon, which had $3.6bn of FY2022 net sales and positive EBITDA."
+    },
+    "ev_ebitda": {
+      "min": 16.29,
+      "p25": 16.8,
+      "median": 17.32,
+      "mean": 25.82,
+      "p75": 30.59,
+      "max": 43.85,
+      "n": 3,
+      "excluded": [
+        "AbbVie/Allergan - LTM EBITDA of -$1,461.0M (goodwill and intangible impairments); NM",
+        "Jazz/GW Pharmaceuticals - LTM EBITDA of -$37.8M; NM",
+        "Pfizer/Global Blood Therapeutics - LTM EBITDA of -$293.2M; NM"
+      ],
+      "note": "On the consistent GAAP basis (operating income + D&A). Alexion's 43.85x is an artefact of a single $2,053.3M Q2-2020 intangible impairment inside the LTM window and should not be read as a market-clearing multiple."
+    },
+    "ev_ebitda_ex_impairment": {
+      "min": 13.11,
+      "p25": 13.21,
+      "median": 13.32,
+      "mean": 13.8,
+      "p75": 14.14,
+      "max": 14.97,
+      "n": 3,
+      "excluded": [
+        "AbbVie/Allergan - add-back not cleanly separable from XBRL; null",
+        "Jazz/GW Pharmaceuticals - EBITDA negative for operating reasons, no add-back appropriate",
+        "Pfizer/Global Blood Therapeutics - EBITDA negative for operating reasons, no add-back appropriate"
+      ],
+      "note": "Same three transactions as above with sourced impairment charges added back. This is the economically meaningful EV/EBITDA set and it is remarkably tight at roughly 13-15x."
+    },
+    "premium_unaffected": {
+      "min": 0.4465,
+      "p25": 0.4636,
+      "median": 0.5222,
+      "mean": 0.6006,
+      "p75": 0.618,
+      "max": 1.0189,
+      "n": 6,
+      "excluded": [],
+      "note": "All six. Unaffected date is the last close before the first public report or rumour of a sale process, which differs from the 1-day-prior close in Shire and GBT."
+    },
+    "premium_unaffected_ex_outlier": {
+      "min": 0.4465,
+      "p25": 0.45,
+      "median": 0.5043,
+      "mean": 0.517,
+      "p75": 0.54,
+      "max": 0.644,
+      "n": 5,
+      "excluded": [
+        "Pfizer/Global Blood Therapeutics - 101.9%"
+      ],
+      "note": "Excludes GBT, whose 101.9% premium is a genuine but unrepresentative outlier: a ~$2.2bn, single-product, pre-inflection biotech whose undisturbed price embedded a low probability of a sale, bid up by three parties. Multi-billion-dollar targets with established franchises do not clear at those premiums, and this five-deal median is the fairer benchmark for a $28bn target like Horizon."
+    },
+    "premium_1day": {
+      "min": 0.073,
+      "p25": 0.3149,
+      "median": 0.4483,
+      "mean": 0.3808,
+      "p75": 0.4907,
+      "max": 0.54,
+      "n": 6,
+      "excluded": [],
+      "note": "All six, to the last close before announcement. Materially lower than the unaffected series because of pre-announcement leaks in Shire (rumours from 28 Mar 2018) and GBT (WSJ report 4 Aug 2022)."
+    }
+  },
+  "banker_precedent_finding": "Morgan Stanley's fairness analysis in Horizon's DEFM14A contains NO named precedent transaction list and no selected/comparable transactions analysis. Its only fairness analyses were a consolidated DCF ($101-$133 per share) and a sum-of-the-parts DCF ($102-$113 per share). The only transaction-based work disclosed is a Premia Paid Analysis, described as reference only and not part of the fairness analysis: a screen of global public biopharmaceutical targets with aggregate value greater than $10 billion, all-cash consideration, announced since 2014 and on or before 8 December 2022, giving a 25th-to-75th percentile premium-to-unaffected range of 39% to 64% (implying $109-$130 per Horizon share) and a premium-to-30-day-VWAP range of 45% to 85% (implying $102-$131). The constituent transactions are not named anywhere in the proxy. The transaction set in this file is therefore independently constructed and is NOT a reconstruction of Morgan Stanley's screen - note in particular that Morgan Stanley's screen required all-cash consideration, whereas five of the six transactions here were cash-and-stock.",
+  "horizon_process_notes": "Confirmed from the primary source. Horizon's DEFM14A 'Background of the Transaction' narrates the process in full and names every participant - unusually, it does not use Party A/Party B pseudonyms for the bidders, naming Sanofi, Amgen and Janssen Global Services, LLC (JNJ) directly; only a fourth invitee is anonymised as 'Company A'. Sequence: Sanofi initiated unsolicited on 15 Oct 2022 and made four proposals before Horizon ran a targeted market check. On 13 Nov 2022 the Horizon board authorised outreach to Amgen, JNJ and Company A, subject to Irish Takeover Panel consent, obtained 14-15 Nov 2022. Management presentations were given to Sanofi and Company A on 17 Nov and to JNJ and Amgen on 18 Nov 2022. Company A withdrew on 19 Nov 2022. JNJ stayed in but could not meet the timetable, was told on 26 Nov it was falling behind, and on 3 Dec 2022 told Horizon it would not bid and issued a Rule 2.8 statement. Only Amgen and Sanofi received data-room access (27 Nov 2022). A 29 Nov 2022 Rule 2.4 announcement was forced by an imminent Wall Street Journal article; no new bidder emerged after it. Final bids were requested by a 5 Dec 2022 process letter for delivery on 9 Dec 2022. Sanofi's best and final was $110.50; Amgen won at $116.50. Sanofi issued a Rule 2.8 statement on 11 Dec 2022 saying the price expectations did not meet its value criteria. Two features matter for the 'rich or fair' question: (i) the board's stated price anchor from 26 Oct 2022 was that it would not authorise a transaction at a double-digit discount to Horizon's then 52-week high of $120.54, which is what dragged bidding from $90 into the $110s; and (ii) the final $116.50 came from Horizon countering Amgen's $116.00, i.e. the last $0.50 was extracted by the seller, and the board explicitly recorded 'substantial risk of losing Amgen's final offer of $116.50 per Horizon Share if Horizon continued to pursue a higher price'.",
+  "horizon_bid_progression": [
+    {
+      "date": "2022-10-15",
+      "party": "Sanofi",
+      "price_per_share": 90.0,
+      "type": "unsolicited non-binding, all cash",
+      "note": "Horizon closed at $62.51 on 14 Oct 2022. Board rejected on 16 Oct as substantially undervaluing Horizon."
+    },
+    {
+      "date": "2022-10-19",
+      "party": "Sanofi",
+      "price_per_share": 95.0,
+      "type": "revised unsolicited non-binding, all cash",
+      "note": "Requested diligence access. Board rejected on 26 Oct as significantly undervaluing Horizon and refused diligence; conveyed price guidance that it would not authorise a deal at a double-digit discount to the then 52-week high of $120.54."
+    },
+    {
+      "date": "2022-11-12",
+      "party": "Sanofi",
+      "price_per_share": 105.0,
+      "type": "revised unsolicited non-binding, all cash",
+      "note": "Horizon closed at $72.93 on 3 Nov 2022. Sanofi said it would not go further without non-public information. On 13 Nov the board granted limited diligence and authorised the market check to Amgen, JNJ and Company A."
+    },
+    {
+      "date": "2022-11-19",
+      "party": "Sanofi",
+      "price_per_share": 106.0,
+      "type": "revised non-binding",
+      "note": "Asked for full diligence from 21 Nov and announcement by 5 Dec. Horizon told Amgen, JNJ and Company A a higher proposal was in and required indications of value by 25 Nov. Company A withdrew the same day."
+    },
+    {
+      "date": "2022-11-25",
+      "party": "Amgen",
+      "price_per_share": 105.0,
+      "type": "initial non-binding, all cash",
+      "note": "Preceded by a call from Robert Bradway (Amgen Chairman/CEO) to Tim Walbert (Horizon Chairman/President/CEO). Submitted in writing via PJT Partners."
+    },
+    {
+      "date": "2022-11-25",
+      "party": "Sanofi",
+      "price_per_share": 106.0,
+      "type": "reiterated as best and final",
+      "note": "Sanofi said the proposal should be considered withdrawn if not accepted by 26 Nov 2022. Horizon did not accept; on 26 Nov the board gave Sanofi and Amgen data-room access instead."
+    },
+    {
+      "date": "2022-12-03",
+      "party": "Janssen Global Services, LLC (Johnson & Johnson)",
+      "price_per_share": null,
+      "type": "declined to bid",
+      "note": "Never submitted a proposal. Issued a Rule 2.8 statement on 3 Dec 2022 that it did not intend to make an offer."
+    },
+    {
+      "date": "2022-12-09",
+      "party": "Sanofi",
+      "price_per_share": 109.0,
+      "type": "revised proposal, all cash",
+      "note": "Submitted with a draft transaction agreement and Rule 2.7 announcement."
+    },
+    {
+      "date": "2022-12-09",
+      "party": "Amgen",
+      "price_per_share": 112.75,
+      "type": "revised proposal, all cash plus contingent dividends",
+      "note": "$112.75 cash plus potential Horizon-paid dividends of $2.75 per share to holders of record 30 Jun 2023 and $2.75 per share to holders of record 30 Sep 2023, each payable only if the transaction had not closed by that date. Headline maximum $118.25."
+    },
+    {
+      "date": "2022-12-10",
+      "party": "Sanofi",
+      "price_per_share": 110.5,
+      "type": "revised, then confirmed as best and final",
+      "note": "Confirmed later the same day as Sanofi's best and final."
+    },
+    {
+      "date": "2022-12-10",
+      "party": "Amgen",
+      "price_per_share": 115.5,
+      "type": "revised, all cash plus the same two contingent $2.75 dividends",
+      "note": "Headline maximum $121.00. Walbert judged neither dividend likely to be paid because closing was expected before 30 Jun 2023, and directed the advisers to signal a preference for a higher clean upfront price."
+    },
+    {
+      "date": "2022-12-10",
+      "party": "Horizon (counter to Amgen)",
+      "price_per_share": 118.25,
+      "type": "seller counter, no dividends",
+      "note": "Horizon proposed $118.25 clean; confirmed by Walbert to Bradway by telephone."
+    },
+    {
+      "date": "2022-12-10",
+      "party": "Amgen",
+      "price_per_share": 116.0,
+      "type": "counter, all cash, no dividends",
+      "note": "Amgen's counter to Horizon's $118.25."
+    },
+    {
+      "date": "2022-12-10",
+      "party": "Horizon (counter to Amgen)",
+      "price_per_share": 116.5,
+      "type": "final seller counter",
+      "note": "Walbert directed Morgan Stanley and J.P. Morgan to counter at $116.50; Amgen agreed. Morgan Stanley delivered its fairness opinion the same day and the board unanimously accepted, recording a substantial risk of losing the offer if it pushed further."
+    },
+    {
+      "date": "2022-12-11",
+      "party": "Sanofi",
+      "price_per_share": null,
+      "type": "withdrew",
+      "note": "Issued a Rule 2.8 statement that it no longer intended to make an offer because the transaction price expectations did not meet its value criteria."
+    },
+    {
+      "date": "2022-12-12",
+      "party": "Amgen",
+      "price_per_share": 116.5,
+      "type": "Rule 2.7 announcement",
+      "note": "Transaction Agreement executed 11 Dec 2022; bridge financing documents executed 12 Dec 2022; announced the morning of 12 Dec 2022."
+    }
+  ],
+  "premiums_paid_reference": {
+    "primary_source": {
+      "description": "U.S.-Listed Biotechnology & Pharmaceutical M&A premiums-paid screen: 72 transactions since 2017 with targets whose primary operations are in biotechnology or pharmaceuticals, restricted to 1-day-prior premiums between 0% and 100%. Underlying data Thomson Reuters and Capital IQ. Prepared as of 31 July 2022, so it is contemporaneous with the Horizon process.",
+      "one_day_prior": {
+        "p25": 0.308,
+        "median": 0.471,
+        "mean": 0.479,
+        "p75": 0.679
+      },
+      "one_month_prior": {
+        "p25": 0.361,
+        "median": 0.581,
+        "mean": 0.64,
+        "p75": 0.827
+      },
+      "source": "Premiums-paid analysis in Exhibit (c)(2) to Stealth BioTherapeutics Corp Schedule 13E-3 (filed 2022-08-08, acc. 0001193125-22-224743), 'Illustrative Premiums Information - U.S.-Listed Biotechnology & Pharmaceutical M&A'; underlying data Thomson Reuters / Capital IQ"
+    },
+    "morgan_stanley_horizon_screen": {
+      "description": "Morgan Stanley's own premia-paid screen for the Horizon board: global public biopharmaceutical targets with aggregate value greater than $10 billion, all-cash consideration, announced since 2014 and on or before 8 December 2022. Reference only, not part of the fairness opinion. Constituents not named.",
+      "premium_to_unaffected_p25": 0.39,
+      "premium_to_unaffected_p75": 0.64,
+      "implied_horizon_value_low": 109.0,
+      "implied_horizon_value_high": 130.0,
+      "premium_to_30day_vwap_p25": 0.45,
+      "premium_to_30day_vwap_p75": 0.85,
+      "implied_horizon_value_vwap_low": 102.0,
+      "implied_horizon_value_vwap_high": 131.0,
+      "source": "Horizon DEFM14A (filed 2023-01-23, acc. 0001193125-23-012549), 'Opinion of Morgan Stanley & Co. LLC - Premia Paid Analysis'"
+    },
+    "this_transaction_set": {
+      "premium_to_unaffected_median": 0.5222,
+      "premium_to_unaffected_median_ex_gbt": 0.5043,
+      "premium_to_unaffected_mean": 0.6006,
+      "premium_to_1day_median": 0.4483,
+      "n": 6,
+      "source": "Computed from the six transactions in this file"
+    },
+    "horizon_actual": {
+      "premium_to_unaffected": 0.479,
+      "unaffected_price": 78.76,
+      "unaffected_date": "2022-11-29",
+      "premium_to_1day": 0.197,
+      "one_day_price": 97.29,
+      "one_day_date": "2022-12-09",
+      "premium_to_30day_vwap": 0.65,
+      "premium_to_60day_vwap": 0.74,
+      "source": "Horizon DEFM14A, 'Horizon's Reasons for the Transaction'"
+    },
+    "interpretation": "Horizon's 47.9% premium to unaffected sits essentially on the 47.1% median of the 72-deal contemporaneous biopharma screen and inside Morgan Stanley's own 39%-64% interquartile band, but slightly BELOW the median of this transaction set: 52.2% across all six, or 50.4% excluding GBT. On premium, therefore, Amgen paid a normal-to-slightly-light control premium, not a rich one. The 19.7% premium to the 1-day-prior close is low only because the Rule 2.4 leak announcement on 29 Nov 2022 had already moved the stock 23% before terms were struck - the same pattern, in extreme form, as GBT (101.9% to unaffected versus 7.3% to the 1-day close)."
+  },
+  "sources": [
+    "AbbVie press release, 'AbbVie to Acquire Allergan in Transformative Move for Both Companies', 25 Jun 2019, https://news.abbvie.com/2019-06-25-AbbVie-to-Acquire-Allergan-in-Transformative-Move-for-Both-Companies",
+    "Alexion Pharmaceuticals SEC XBRL companyfacts, CIK 0000899866 (FY2019 10-K, Q3 2019 10-Q, Q3 2020 10-Q)",
+    "Allergan plc SEC XBRL companyfacts, CIK 0001578845 (FY2018 10-K, Q1 2018 10-Q, Q1 2019 10-Q)",
+    "AstraZeneca press release, 'AstraZeneca to acquire Alexion, accelerating the Company's strategic and financial development', 12 Dec 2020, https://www.astrazeneca.com/media-centre/press-releases/2020/astrazeneca-to-acquire-alexion.html",
+    "Bristol-Myers Squibb press release, 'Bristol-Myers Squibb to Acquire Celgene to Create a Premier Innovative Biopharma Company', 3 Jan 2019",
+    "Celgene Corporation SEC XBRL companyfacts, CIK 0000816284 (FY2017 10-K, Q3 2017 10-Q, Q3 2018 10-Q)",
+    "GW Pharmaceuticals DEFM14A filed 2021-03-15, acc. 0001193125-21-081425, 'Background of the Merger', https://www.sec.gov/Archives/edgar/data/1351288/000119312521081425/d320586ddefm14a.htm",
+    "GW Pharmaceuticals plc SEC XBRL companyfacts, CIK 0001351288 (FY2019 10-K, FY2020 10-K, Q3 2019 10-Q, Q3 2020 10-Q)",
+    "Global Blood Therapeutics DEFM14A filed 2022-08-29, acc. 0001140361-22-031170, 'Background of the Merger', https://www.sec.gov/Archives/edgar/data/1629137/000114036122031170/ny20005024x2_defm14a.htm",
+    "Global Blood Therapeutics SEC XBRL companyfacts, CIK 0001629137 (FY2021 10-K, Q2 2021 10-Q, Q2 2022 10-Q)",
+    "Horizon DEFM14A (filed 2023-01-23, acc. 0001193125-23-012549), 'Background of the Transaction'",
+    "Horizon DEFM14A (filed 2023-01-23, acc. 0001193125-23-012549), 'Opinion of Morgan Stanley & Co. LLC - Premia Paid Analysis'",
+    "Jazz Pharmaceuticals / GW Pharmaceuticals joint press release, 3 Feb 2021, filed as Ex-99.1 to GW Pharmaceuticals Form 8-K, acc. 0001193125-21-043368, https://www.sec.gov/Archives/edgar/data/1351288/000119312521043368/d134604dex991.htm",
+    "Pfizer press release, 'Pfizer to Acquire Global Blood Therapeutics for $5.4 Billion to Enhance Presence in Rare Hematology', 8 Aug 2022, https://www.pfizer.com/news/press-release/press-release-detail/pfizer-acquire-global-blood-therapeutics-54-billion-enhance",
+    "Premiums-paid analysis in Exhibit (c)(2) to Stealth BioTherapeutics Corp Schedule 13E-3 (filed 2022-08-08, acc. 0001193125-22-224743), 'Illustrative Premiums Information - U.S.-Listed Biotechnology & Pharmaceutical M&A'; underlying data Thomson Reuters / Capital IQ",
+    "Reuters / TheStreet coverage of the 8 May 2018 announcement: '\u00a349.01 per share, a 27.1% premium to their Friday closing level' (Friday = 4 May 2018; 7 May 2018 was a UK bank holiday)",
+    "Reuters/CNBC coverage of the 8 Aug 2022 announcement reporting a 7.3% premium to the 5 Aug 2022 close and 42.7% to the 4 Aug 2022 close, the last close before the Wall Street Journal reported Pfizer was in advanced talks",
+    "Shire plc SEC XBRL companyfacts, CIK 0000936402 (FY2017 10-K, Q1 2017 10-Q, Q1 2018 10-Q)",
+    "Takeda/Shire Rule 2.7 firm offer announcement, 8 May 2018, filed as Ex-99.1 to Shire plc Form 8-K, acc. 0000950103-18-006041, https://www.sec.gov/Archives/edgar/data/936402/000095010318006041/dp90879_9901.htm"
+  ],
+  "gaps": [
+    "Celgene's and Allergan's actual unaffected closing prices are not printed in the BMS and AbbVie press releases, only the premium percentages (54% and 45%). unaffected_price is set to null for both rather than back-solved. The premiums themselves are as stated by the acquirers.",
+    "Global Blood Therapeutics' unaffected price of $33.93 on 3 Aug 2022 is now taken directly from GBT's merger proxy and is fully sourced. The intermediate leak-day closes of roughly $48.00 (4 Aug) and $63.84 (5 Aug) remain back-solved from press-reported premiums of 42.7% and 7.3% and are used only for the 1-day premium, which is therefore the weakest number in the GBT row.",
+    "Shire's 27.1% premium to the 4 May 2018 close is from press coverage, not from the Rule 2.7 announcement, which quotes only the 64.4% unaffected and 56.2% 30-day-VWAP premiums to 23 March 2018.",
+    "Shire's USD figures depend on which FX rate is used. The Rule 2.7 announcement pairs GBP 49.01 with GBP:USD 1.3945 (23 April 2018 basis), giving $68.34 per share and $64.1bn of equity value; at the 'Latest Practicable Date' rate of 1.3546 in the same document the GBP 46bn equity value is $62.3bn, which is the figure the press used. The 1.3945 basis is used here for internal consistency with the per-share price. Multiples move by roughly 2-3% between the two.",
+    "Global Blood Therapeutics' equity value of $5,786.7M is derived, not printed: GBT's proxy discloses a $217M company termination fee equal to 3.75% of transaction equity value (and a $326M reverse fee equal to 5.625%), which back-solves to $5,786.7M and $5,795.6M respectively. The $5,470.5M enterprise value here is that equity value less $316.2M of net cash from the Q2 2022 10-Q, and it reconciles to Pfizer's stated 'approximately $5.4 billion including debt and net of cash acquired'. Neither figure is printed as such in a filing.",
+    "GBT's debt composition at 30 Jun 2022 is ambiguous in XBRL: us-gaap:LongTermDebt is $347.8M while us-gaap:ConvertibleDebt is $334.8M and us-gaap:DebtInstrumentCarryingAmount is $250.0M. Total debt of $347.8M is used. This was not reconciled to the face of the balance sheet.",
+    "AstraZeneca's '$39 billion total consideration' for Alexion is treated as an equity value. AstraZeneca did not publish a separate enterprise value; the $39,295M here adds Alexion's $295M net debt at 30 Sep 2020.",
+    "EV/EBITDA is meaningful for only three of the six transactions on the consistent GAAP definition. Allergan, GW and GBT all had negative LTM EBITDA and are excluded from every EV/EBITDA statistic. n=3 is a thin sample and the medians should be treated as indicative.",
+    "Alexion's headline 43.85x EV/EBITDA is an artefact of one $2,053.3M intangible impairment inside the LTM window. The ex-impairment series (13.11x-14.97x) is far more informative but is a non-GAAP construct assembled here, not a figure any bank published.",
+    "Allergan's ex-impairment EBITDA is null. Its LTM operating loss mixes goodwill impairments (FY2018 $2,841.1M, Q1 2019 $2,467.0M) with indefinite- and finite-lived intangible impairments that could not be cleanly isolated for the exact LTM window from the XBRL tags available, so no add-back was constructed.",
+    "Competitive process is now verified from primary merger proxies for Horizon, GBT and GW. For Alexion, Shire, Celgene and Allergan it rests on press coverage and public statements rather than on those targets' own 'Background of the Merger' sections, which were not retrieved. The characterisations there (single-bidder for Alexion, Celgene and Allergan; five-round bilateral plus a one-day Allergan flirtation for Shire) should be treated as well-supported but not proxy-verified.",
+    "The identities of GBT's Company A and Company B, and of Horizon's Company A, are not disclosed in the respective proxies and were not independently determined.",
+    "No management-adjusted (company-defined) LTM adjusted EBITDA was assembled for any target. The brief's fallback of quoting the market's adjusted-EBITDA basis was not achievable within this workstream for any of the six without building non-GAAP reconciliations quarter by quarter. The ex-impairment series is the substitute and is labelled as such.",
+    "Pfizer/Seagen (announced 13 Mar 2023, $43bn, $229 per share, all cash) post-dates the Horizon announcement and is deliberately excluded from the set and from every statistic. It is noted here only as a footnote to the period.",
+    "UCB/Zogenix, Pfizer/Biohaven, Pfizer/Arena Pharmaceuticals and Amgen/ChemoCentryx were considered and excluded - see the markdown file for the reasoning. Excluding them means the set skews to very large deals; the median EV/Revenue would rise if more small, negative-EBITDA rare-disease targets were added."
+  ]
+}

@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+data/prices/
+.DS_Store

@@ -1,0 +1,1287 @@
+{
+ "wacc": {
+  "low": {
+   "risk_free": 0.0357,
+   "erp": 0.055,
+   "levered_beta": 0.9,
+   "beta_source": "override",
+   "cost_of_equity": 0.0852,
+   "pretax_cost_of_debt": 0.06070501930501931,
+   "tax_rate": 0.125,
+   "after_tax_cost_of_debt": 0.05311689189189189,
+   "weight_debt": 0.12689122105320408,
+   "weight_equity": 0.873108778946796,
+   "debt_mv": 2594.0,
+   "equity_mv": 17848.706583400002,
+   "wacc": 0.0811289352369802,
+   "debt_detail": {
+    "tranches": [
+     [
+      "2028 Term Loan B",
+      1572.0,
+      0.0619
+     ],
+     [
+      "2026 Term Loans",
+      418.0,
+      0.0644
+     ],
+     [
+      "5.50% Senior Notes 2027",
+      600.0,
+      0.055
+     ]
+    ],
+    "total_principal": 2590.0,
+    "pretax_kd": 0.06070501930501931
+   }
+  },
+  "base": {
+   "risk_free": 0.0357,
+   "erp": 0.0575,
+   "levered_beta": 1.0,
+   "beta_source": "override",
+   "cost_of_equity": 0.0932,
+   "pretax_cost_of_debt": 0.06070501930501931,
+   "tax_rate": 0.125,
+   "after_tax_cost_of_debt": 0.05311689189189189,
+   "weight_debt": 0.12689122105320408,
+   "weight_equity": 0.873108778946796,
+   "debt_mv": 2594.0,
+   "equity_mv": 17848.706583400002,
+   "wacc": 0.08811380546855457,
+   "debt_detail": {
+    "tranches": [
+     [
+      "2028 Term Loan B",
+      1572.0,
+      0.0619
+     ],
+     [
+      "2026 Term Loans",
+      418.0,
+      0.0644
+     ],
+     [
+      "5.50% Senior Notes 2027",
+      600.0,
+      0.055
+     ]
+    ],
+    "total_principal": 2590.0,
+    "pretax_kd": 0.06070501930501931
+   }
+  },
+  "high": {
+   "risk_free": 0.0357,
+   "erp": 0.06,
+   "levered_beta": 1.15,
+   "beta_source": "override",
+   "cost_of_equity": 0.10469999999999999,
+   "pretax_cost_of_debt": 0.06070501930501931,
+   "tax_rate": 0.125,
+   "after_tax_cost_of_debt": 0.05311689189189189,
+   "weight_debt": 0.12689122105320408,
+   "weight_equity": 0.873108778946796,
+   "debt_mv": 2594.0,
+   "equity_mv": 17848.706583400002,
+   "wacc": 0.09815455642644272,
+   "debt_detail": {
+    "tranches": [
+     [
+      "2028 Term Loan B",
+      1572.0,
+      0.0619
+     ],
+     [
+      "2026 Term Loans",
+      418.0,
+      0.0644
+     ],
+     [
+      "5.50% Senior Notes 2027",
+      600.0,
+      0.055
+     ]
+    ],
+    "total_principal": 2590.0,
+    "pretax_kd": 0.06070501930501931
+   }
+  }
+ },
+ "wacc_reconciliation": {
+  "ms_wacc_range": [
+   0.089,
+   0.102
+  ],
+  "implied_beta_at_ms_low": 1.0176519572124079,
+  "implied_beta_at_ms_high": 1.276596732449304,
+  "my_wacc_range": [
+   0.0811289352369802,
+   0.09815455642644272
+  ],
+  "my_beta_range": [
+   0.9,
+   1.15
+  ],
+  "overlap": [
+   0.089,
+   0.09815455642644272
+  ],
+  "ranges_overlap": true
+ },
+ "cost_of_debt": {
+  "tranches": [
+   [
+    "2028 Term Loan B",
+    1572.0,
+    0.0619
+   ],
+   [
+    "2026 Term Loans",
+    418.0,
+    0.0644
+   ],
+   [
+    "5.50% Senior Notes 2027",
+    600.0,
+    0.055
+   ]
+  ],
+  "total_principal": 2590.0,
+  "pretax_kd": 0.06070501930501931
+ },
+ "dcf_range": {
+  "perpetuity_grid": {
+   "low|low": 123.24392240905465,
+   "low|base": 136.25588768774668,
+   "low|high": 144.90366512226745,
+   "base|low": 114.50267546838946,
+   "base|base": 125.39739597190167,
+   "base|high": 132.51038122691034,
+   "high|low": 103.61780899107862,
+   "high|base": 112.16788034405431,
+   "high|high": 117.62872893986989
+  },
+  "exit_grid": {
+   "low|low": 120.28480340990325,
+   "low|base": 134.15071389098034,
+   "low|high": 143.39465421169837,
+   "base|low": 114.71539324608509,
+   "base|base": 127.75842379503149,
+   "base|high": 136.4537774943291,
+   "high|low": 107.27348586366543,
+   "high|base": 119.22661498770425,
+   "high|high": 127.19536773706348
+  },
+  "perpetuity_range": [
+   103.61780899107862,
+   144.90366512226745
+  ],
+  "exit_range": [
+   107.27348586366543,
+   143.39465421169837
+  ],
+  "blended_range": [
+   103.61780899107862,
+   144.90366512226745
+  ],
+  "base_perpetuity": 125.39739597190167,
+  "base_exit": 127.75842379503149
+ },
+ "dcf_base": {
+  "wacc": 0.08811380546855457,
+  "terminal_growth": -0.02,
+  "exit_multiple": 7.5,
+  "years": [
+   2023,
+   2024,
+   2025,
+   2026,
+   2027,
+   2028,
+   2029,
+   2030,
+   2031,
+   2032
+  ],
+  "ufcf": [
+   770.0,
+   1453.0,
+   1909.0,
+   2225.0,
+   2401.0,
+   2684.0,
+   2872.0,
+   3307.0,
+   3541.0,
+   3712.0
+  ],
+  "discount_factors": [
+   0.9586560993617268,
+   0.8810255825666307,
+   0.8096814672682613,
+   0.7441146902089004,
+   0.6838574113012709,
+   0.6284796754387229,
+   0.5775863446269687,
+   0.5308142785471351,
+   0.487829743432545,
+   0.4483260307707242
+  ],
+  "pv_explicit": 15354.235716759242,
+  "terminal_ebitda_derived": 4654.857142857143,
+  "tax_rate": 0.125,
+  "net_debt": 463.47299999999996,
+  "perpetuity": {
+   "tv": 33647.50675673941,
+   "pv_tv": 15085.053149580102,
+   "ev": 30439.288866339346,
+   "tv_pct_of_ev": 0.49557836964652596,
+   "tv_discounted_at_year_end": 29815.613927800034,
+   "equity_value": 29975.815866339348,
+   "per_share": 125.39739597190167,
+   "fd_shares": 239.04655781732632
+  },
+  "exit_multiple_method": {
+   "tv": 34911.42857142857,
+   "pv_tv": 15651.702199964226,
+   "ev": 31005.937916723466,
+   "tv_pct_of_ev": 0.5047969276724337,
+   "tv_discounted_at_year_end": 30358.835496148306,
+   "equity_value": 30542.464916723467,
+   "per_share": 127.75842379503149,
+   "fd_shares": 239.0641963908705
+  },
+  "reconciliation": {
+   "implied_exit_multiple_from_perpetuity": 7.228472480271785,
+   "implied_perpetuity_growth_from_exit_multiple": -0.016462059370310513
+  }
+ },
+ "dcf_15yr_crosscheck": {
+  "wacc": 0.08811380546855457,
+  "terminal_growth": -0.02,
+  "exit_multiple": 7.5,
+  "years": [
+   2023,
+   2024,
+   2025,
+   2026,
+   2027,
+   2028,
+   2029,
+   2030,
+   2031,
+   2032,
+   2033,
+   2034,
+   2035,
+   2036,
+   2037
+  ],
+  "ufcf": [
+   770.0,
+   1453.0,
+   1909.0,
+   2225.0,
+   2401.0,
+   2684.0,
+   2872.0,
+   3307.0,
+   3541.0,
+   3712.0,
+   3863.0,
+   3731.0,
+   3631.0,
+   3553.0,
+   3438.0
+  ],
+  "discount_factors": [
+   0.9586560993617268,
+   0.8810255825666307,
+   0.8096814672682613,
+   0.7441146902089004,
+   0.6838574113012709,
+   0.6284796754387229,
+   0.5775863446269687,
+   0.5308142785471351,
+   0.487829743432545,
+   0.4483260307707242,
+   0.4120212688393102,
+   0.37865641146046203,
+   0.34799338962288795,
+   0.319813412782717,
+   0.2939154077224502
+  ],
+  "pv_explicit": 21768.983174531964,
+  "terminal_ebitda_derived": 4284.571428571428,
+  "tax_rate": 0.125,
+  "net_debt": 463.47299999999996,
+  "perpetuity": {
+   "tv": 31163.827648079223,
+   "pv_tv": 9159.52910937737,
+   "ev": 30928.512283909335,
+   "tv_pct_of_ev": 0.29615162298455094,
+   "tv_discounted_at_year_end": 30549.821622517866,
+   "equity_value": 30465.039283909333,
+   "per_share": 127.4358183425496,
+   "fd_shares": 239.0618248475386
+  },
+  "exit_multiple_method": {
+   "tv": 32134.285714285714,
+   "pv_tv": 9444.761687583992,
+   "ev": 31213.744862115956,
+   "tv_pct_of_ev": 0.3025834205189226,
+   "tv_discounted_at_year_end": 30823.261573352313,
+   "equity_value": 30750.27186211596,
+   "per_share": 128.62428244171713,
+   "fd_shares": 239.07050269492996
+  },
+  "reconciliation": {
+   "implied_exit_multiple_from_perpetuity": 7.273499384387655,
+   "implied_perpetuity_growth_from_exit_multiple": -0.01705051524020841
+  }
+ },
+ "trading_comps": {
+  "basis": {
+   "ltm_revenue": 3701.5,
+   "ltm_ebitda_gaap": 1064.7,
+   "ltm_ebitda_adjusted": 1429.1,
+   "ltm_eps_gaap": 2.43,
+   "ltm_eps_nongaap": 5.07,
+   "net_debt": 463.47299999999996
+  },
+  "methods": {
+   "EV/LTM Revenue": {
+    "rows": {
+     "p25": {
+      "multiple": 4.74,
+      "ev": 17545.11,
+      "equity": 17081.637000000002,
+      "per_share": 71.67187567110437
+     },
+     "median": {
+      "multiple": 6.26,
+      "ev": 23171.39,
+      "equity": 22707.917,
+      "per_share": 95.11461083798389
+     },
+     "p75": {
+      "multiple": 7.92,
+      "ev": 29315.88,
+      "equity": 28852.407,
+      "per_share": 120.71654529654992
+     }
+    },
+    "n": 6,
+    "excluded": [],
+    "note": "Full 6-company set; no exclusions needed.",
+    "range": [
+     71.67187567110437,
+     120.71654529654992
+    ]
+   },
+   "EV/LTM EBITDA": {
+    "rows": {
+     "p25": {
+      "multiple": 14.37,
+      "ev": 15299.739,
+      "equity": 14836.266,
+      "per_share": 62.31620234798599
+     },
+     "median": {
+      "multiple": 16.22,
+      "ev": 17269.434,
+      "equity": 16805.961000000003,
+      "per_share": 70.52323048105615
+     },
+     "p75": {
+      "multiple": 17.89,
+      "ev": 19047.483,
+      "equity": 18584.010000000002,
+      "per_share": 77.9317369579351
+     }
+    },
+    "n": 4,
+    "excluded": [
+     "BMRN",
+     "NBIX"
+    ],
+    "note": "Ex BMRN and NBIX, whose >80x multiples reflect sub-scale EBITDA, not value. Applied to Horizon's GAAP-basis LTM EBITDA of $1,064.7mm to match the basis on which the comp multiples were built.",
+    "range": [
+     62.31620234798599,
+     77.9317369579351
+    ]
+   },
+   "P/E (GAAP)": {
+    "rows": {
+     "p25": {
+      "multiple": 20.1,
+      "per_share": 48.843
+     },
+     "median": {
+      "multiple": 21.0,
+      "per_share": 51.03
+     },
+     "p75": {
+      "multiple": 22.8,
+      "per_share": 55.404
+     }
+    },
+    "n": 3,
+    "excluded": [
+     "JAZZ",
+     "BMRN",
+     "NBIX"
+    ],
+    "note": "WEAK: n=3 after excluding loss-making or near-zero-EPS names. Indicative only.",
+    "range": [
+     48.843,
+     55.404
+    ]
+   },
+   "P/E (non-GAAP)": {
+    "rows": {
+     "p25": {
+      "multiple": 15.6,
+      "per_share": 79.092
+     },
+     "median": {
+      "multiple": 27.1,
+      "per_share": 137.39700000000002
+     },
+     "p75": {
+      "multiple": 40.12,
+      "per_share": 203.4084
+     }
+    },
+    "n": 4,
+    "excluded": [],
+    "note": "n=4. Non-GAAP definitions are not uniform across issuers; treat as indicative.",
+    "range": [
+     79.092,
+     203.4084
+    ]
+   }
+  },
+  "memo_adjusted_ebitda_crosscheck": {
+   "multiple": 16.22,
+   "metric": 1429.1,
+   "per_share": 95.15049402105636,
+   "warning": "BASIS MISMATCH \u2014 a GAAP-basis comp multiple on an adjusted-basis metric. Shown to size the distortion, not used in the range."
+  },
+  "headline_range": [
+   62.31620234798599,
+   120.71654529654992
+  ],
+  "headline_basis": "p25-p75 of EV/LTM Revenue and EV/LTM EBITDA. P/E methods reported but excluded from the range (n too small).",
+  "control_premium_warning": "This is a MINORITY/standalone range. It excludes any control premium and any synergies, and is therefore NOT the benchmark for judging a takeover price."
+ },
+ "precedents": {
+  "basis": {
+   "ltm_revenue": 3701.5,
+   "ltm_ebitda_gaap": 1064.7,
+   "net_debt": 463.47299999999996
+  },
+  "methods": {
+   "EV/LTM Revenue (precedents)": {
+    "rows": {
+     "p25": {
+      "multiple": 5.38,
+      "ev": 19914.07,
+      "equity": 19450.597,
+      "per_share": 81.54250100452727
+     },
+     "median": {
+      "multiple": 5.73,
+      "ev": 21209.595,
+      "equity": 20746.122000000003,
+      "per_share": 86.94049923374295
+     },
+     "p75": {
+      "multiple": 6.23,
+      "ev": 23060.345,
+      "equity": 22596.872000000003,
+      "per_share": 94.65192527547968
+     }
+    },
+    "n": 4,
+    "excluded": [
+     "Jazz/GW Pharmaceuticals (13.77x)",
+     "Pfizer/Global Blood Therapeutics (22.99x)"
+    ],
+    "statistic_used": "ev_revenue_commercial_scale_only",
+    "note": "Restricted to the four large, established commercial targets (Alexion, Shire, Celgene, Allergan). This is the more defensible read-across for Horizon, which had $3.6bn of FY2022 net sales and positive EBITDA.",
+    "range": [
+     81.54250100452727,
+     94.65192527547968
+    ]
+   },
+   "EV/LTM EBITDA (precedents)": {
+    "rows": {
+     "p25": {
+      "multiple": 13.21,
+      "ev": 14064.687000000002,
+      "equity": 13601.214000000002,
+      "per_share": 57.17017389698013
+     },
+     "median": {
+      "multiple": 13.32,
+      "ev": 14181.804,
+      "equity": 13718.331,
+      "per_share": 57.65815935354103
+     },
+     "p75": {
+      "multiple": 14.14,
+      "ev": 15054.858000000002,
+      "equity": 14591.385000000002,
+      "per_share": 61.29586912063139
+     }
+    },
+    "n": 3,
+    "excluded": [
+     "AbbVie/Allergan - add-back not cleanly separable from XBRL; null",
+     "Jazz/GW Pharmaceuticals - EBITDA negative for operating reasons, no add-back appropriate",
+     "Pfizer/Global Blood Therapeutics - EBITDA negative for operating reasons, no add-back appropriate"
+    ],
+    "statistic_used": "ev_ebitda_ex_impairment",
+    "note": "Same three transactions as above with sourced impairment charges added back. This is the economically meaningful EV/EBITDA set and it is remarkably tight at roughly 13-15x.",
+    "range": [
+     57.17017389698013,
+     61.29586912063139
+    ]
+   },
+   "Premium paid to unaffected price": {
+    "rows": {
+     "p25": {
+      "premium": 0.4636,
+      "per_share": 115.27313600000001
+     },
+     "median": {
+      "premium": 0.5222,
+      "per_share": 119.88847200000001
+     },
+     "p75": {
+      "premium": 0.618,
+      "per_share": 127.43368
+     }
+    },
+    "n": 6,
+    "range": [
+     115.27313600000001,
+     127.43368
+    ],
+    "note": "Applied to Horizon's unaffected close of $78.76 on 2022-11-29."
+   }
+  },
+  "n_transactions": 6,
+  "headline_range": [
+   57.17017389698013,
+   127.43368
+  ],
+  "control_value_note": "These multiples ALREADY embed control premia and buyer synergies. This is the correct benchmark against which to judge the $116.50 paid."
+ },
+ "sources_and_uses": {
+  "sources": [
+   [
+    "Senior notes issued 2023-03-02 (8 tranches, wtd avg coupon 5.42%)",
+    24000.0
+   ],
+   [
+    "Term loan drawn Oct-2023 ($2.0bn 18-month + $2.0bn 3-year)",
+    4000.0
+   ],
+   [
+    "Horizon cash acquired at close",
+    681.0
+   ]
+  ],
+  "uses": [
+   [
+    "Cash consideration to Horizon common shareholders",
+    26700.0
+   ],
+   [
+    "Cash consideration to Horizon option/RSU/PSU holders",
+    523.0
+   ],
+   [
+    "Repayment of Horizon debt at close",
+    382.0
+   ],
+   [
+    "Underwriting discounts on the notes",
+    132.875
+   ],
+   [
+    "Notes offering expenses",
+    25.9
+   ],
+   [
+    "Bridge facility cost (expensed Q1-2023)",
+    98.0
+   ],
+   [
+    "Transaction costs (advisory, legal)",
+    320.0
+   ],
+   [
+    "Retained on balance sheet / cash on hand contribution (balancing item)",
+    499.22499999999854
+   ]
+  ],
+  "total_sources": 28681.0,
+  "total_uses": 28681.0,
+  "plug": 499.22499999999854,
+  "plug_note": "Amgen never disclosed a dollar figure for cash on hand applied to the purchase price. Net new debt proceeds ($27,777mm) EXCEEDED the net cash outlay for acquisitions ($26,989mm) and Amgen's cash balance ROSE from $7,629mm to $10,944mm over FY2023, so the deal was effectively 100% debt-funded and the balancing item is a surplus, not a cash draw. Foregone interest income on cash is therefore modelled at zero.",
+  "non_cash_memo": [
+   [
+    "Amgen replacement equity awards issued to Horizon employees (non-cash)",
+    180.0
+   ],
+   [
+    "Severance and employee-related costs (Q4-2023)",
+    167.0
+   ]
+  ],
+  "purchase_price_memo": {
+   "price_per_share": 116.5,
+   "fully_diluted_shares": 238.97366430214592,
+   "equity_value": 27840.4,
+   "total_consideration_per_10K": 27833.0
+  }
+ },
+ "accretion": {
+  "nongaap": {
+   "2024": {
+    "year": 2024,
+    "basis": "nongaap",
+    "standalone": {
+     "revenue": 27398.0,
+     "net_income": 10127.519999999999,
+     "shares": 541.0,
+     "eps": 18.72
+    },
+    "target": {
+     "revenue": 5128.0,
+     "nopat": 2004.0,
+     "depreciation_after_tax": 25.304125000000003,
+     "sbc_after_tax": 192.79837500000002,
+     "net_income": 1785.8974999999998
+    },
+    "synergies": {
+     "pct_phased": 0.25,
+     "pretax": 125.0,
+     "after_tax": 101.875
+    },
+    "financing": {
+     "notes_balance": 24000.0,
+     "notes_interest": 1300.488,
+     "term_loan_balance": 4000.0,
+     "term_loan_interest": 262.0,
+     "total": 1562.488,
+     "after_tax": 1273.42772
+    },
+    "gaap_charges": null,
+    "pro_forma": {
+     "revenue": 32526.0,
+     "net_income": 10741.864779999998,
+     "shares": 542.7,
+     "eps": 19.79337530864197
+    },
+    "accretion": {
+     "dollars": 1.073375308641971,
+     "percent": 0.05733842460694283,
+     "verdict": "ACCRETIVE"
+    }
+   },
+   "2025": {
+    "year": 2025,
+    "basis": "nongaap",
+    "standalone": {
+     "revenue": 28219.94,
+     "net_income": 10532.6208,
+     "shares": 541.0,
+     "eps": 19.4688
+    },
+    "target": {
+     "revenue": 5707.0,
+     "nopat": 2410.0,
+     "depreciation_after_tax": 27.834537500000007,
+     "sbc_after_tax": 212.07821250000006,
+     "net_income": 2170.08725
+    },
+    "synergies": {
+     "pct_phased": 0.6,
+     "pretax": 300.0,
+     "after_tax": 244.49999999999997
+    },
+    "financing": {
+     "notes_balance": 24000.0,
+     "notes_interest": 1300.488,
+     "term_loan_balance": 4000.0,
+     "term_loan_interest": 262.0,
+     "total": 1562.488,
+     "after_tax": 1273.42772
+    },
+    "gaap_charges": null,
+    "pro_forma": {
+     "revenue": 33926.94,
+     "net_income": 11673.780330000001,
+     "shares": 542.7,
+     "eps": 21.510558927584302
+    },
+    "accretion": {
+     "dollars": 2.0417589275843007,
+     "percent": 0.10487338344347363,
+     "verdict": "ACCRETIVE"
+    }
+   }
+  },
+  "gaap": {
+   "2024": {
+    "year": 2024,
+    "basis": "gaap",
+    "standalone": {
+     "revenue": 27398.0,
+     "net_income": 7755.992400000001,
+     "shares": 541.0,
+     "eps": 14.336400000000001
+    },
+    "target": {
+     "revenue": 5128.0,
+     "nopat": 2004.0,
+     "depreciation_after_tax": 25.304125000000003,
+     "sbc_after_tax": 192.79837500000002,
+     "net_income": 1785.8974999999998
+    },
+    "synergies": {
+     "pct_phased": 0.25,
+     "pretax": 125.0,
+     "after_tax": 101.875
+    },
+    "financing": {
+     "notes_balance": 24000.0,
+     "notes_interest": 1300.488,
+     "term_loan_balance": 4000.0,
+     "term_loan_interest": 262.0,
+     "total": 1562.488,
+     "after_tax": 1273.42772
+    },
+    "gaap_charges": {
+     "intangible_amortisation": 1959.0,
+     "inventory_stepup": 2233.3333333333335,
+     "total": 4192.333333333334,
+     "after_tax": 3668.291666666667
+    },
+    "pro_forma": {
+     "revenue": 32526.0,
+     "net_income": 4702.0455133333335,
+     "shares": 542.7,
+     "eps": 8.664170837172163
+    },
+    "accretion": {
+     "dollars": -5.672229162827838,
+     "percent": -0.39565226715408597,
+     "verdict": "DILUTIVE"
+    }
+   },
+   "2025": {
+    "year": 2025,
+    "basis": "gaap",
+    "standalone": {
+     "revenue": 28219.94,
+     "net_income": 8066.232096000001,
+     "shares": 541.0,
+     "eps": 14.909856000000001
+    },
+    "target": {
+     "revenue": 5707.0,
+     "nopat": 2410.0,
+     "depreciation_after_tax": 27.834537500000007,
+     "sbc_after_tax": 212.07821250000006,
+     "net_income": 2170.08725
+    },
+    "synergies": {
+     "pct_phased": 0.6,
+     "pretax": 300.0,
+     "after_tax": 244.49999999999997
+    },
+    "financing": {
+     "notes_balance": 24000.0,
+     "notes_interest": 1300.488,
+     "term_loan_balance": 4000.0,
+     "term_loan_interest": 262.0,
+     "total": 1562.488,
+     "after_tax": 1273.42772
+    },
+    "gaap_charges": {
+     "intangible_amortisation": 1959.0,
+     "inventory_stepup": 2233.3333333333335,
+     "total": 4192.333333333334,
+     "after_tax": 3668.291666666667
+    },
+    "pro_forma": {
+     "revenue": 33926.94,
+     "net_income": 5539.099959333334,
+     "shares": 542.7,
+     "eps": 10.206559718690498
+    },
+    "accretion": {
+     "dollars": -4.703296281309504,
+     "percent": -0.3154488065685881,
+     "verdict": "DILUTIVE"
+    }
+   }
+  }
+ },
+ "accretion_no_synergies": {
+  "nongaap": {
+   "2024": {
+    "year": 2024,
+    "basis": "nongaap",
+    "standalone": {
+     "revenue": 27398.0,
+     "net_income": 10127.519999999999,
+     "shares": 541.0,
+     "eps": 18.72
+    },
+    "target": {
+     "revenue": 5128.0,
+     "nopat": 2004.0,
+     "depreciation_after_tax": 25.304125000000003,
+     "sbc_after_tax": 192.79837500000002,
+     "net_income": 1785.8974999999998
+    },
+    "synergies": {
+     "pct_phased": 0.0,
+     "pretax": 0.0,
+     "after_tax": 0.0
+    },
+    "financing": {
+     "notes_balance": 24000.0,
+     "notes_interest": 1300.488,
+     "term_loan_balance": 4000.0,
+     "term_loan_interest": 262.0,
+     "total": 1562.488,
+     "after_tax": 1273.42772
+    },
+    "gaap_charges": null,
+    "pro_forma": {
+     "revenue": 32526.0,
+     "net_income": 10639.989779999998,
+     "shares": 542.7,
+     "eps": 19.605656495301265
+    },
+    "accretion": {
+     "dollars": 0.8856564953012658,
+     "percent": 0.04731071021908462,
+     "verdict": "ACCRETIVE"
+    }
+   },
+   "2025": {
+    "year": 2025,
+    "basis": "nongaap",
+    "standalone": {
+     "revenue": 28219.94,
+     "net_income": 10532.6208,
+     "shares": 541.0,
+     "eps": 19.4688
+    },
+    "target": {
+     "revenue": 5707.0,
+     "nopat": 2410.0,
+     "depreciation_after_tax": 27.834537500000007,
+     "sbc_after_tax": 212.07821250000006,
+     "net_income": 2170.08725
+    },
+    "synergies": {
+     "pct_phased": 0.0,
+     "pretax": 0.0,
+     "after_tax": 0.0
+    },
+    "financing": {
+     "notes_balance": 24000.0,
+     "notes_interest": 1300.488,
+     "term_loan_balance": 4000.0,
+     "term_loan_interest": 262.0,
+     "total": 1562.488,
+     "after_tax": 1273.42772
+    },
+    "gaap_charges": null,
+    "pro_forma": {
+     "revenue": 33926.94,
+     "net_income": 11429.280330000001,
+     "shares": 542.7,
+     "eps": 21.060033775566612
+    },
+    "accretion": {
+     "dollars": 1.5912337755666108,
+     "percent": 0.08173250408687793,
+     "verdict": "ACCRETIVE"
+    }
+   }
+  },
+  "gaap": {
+   "2024": {
+    "year": 2024,
+    "basis": "gaap",
+    "standalone": {
+     "revenue": 27398.0,
+     "net_income": 7755.992400000001,
+     "shares": 541.0,
+     "eps": 14.336400000000001
+    },
+    "target": {
+     "revenue": 5128.0,
+     "nopat": 2004.0,
+     "depreciation_after_tax": 25.304125000000003,
+     "sbc_after_tax": 192.79837500000002,
+     "net_income": 1785.8974999999998
+    },
+    "synergies": {
+     "pct_phased": 0.0,
+     "pretax": 0.0,
+     "after_tax": 0.0
+    },
+    "financing": {
+     "notes_balance": 24000.0,
+     "notes_interest": 1300.488,
+     "term_loan_balance": 4000.0,
+     "term_loan_interest": 262.0,
+     "total": 1562.488,
+     "after_tax": 1273.42772
+    },
+    "gaap_charges": {
+     "intangible_amortisation": 1959.0,
+     "inventory_stepup": 2233.3333333333335,
+     "total": 4192.333333333334,
+     "after_tax": 3668.291666666667
+    },
+    "pro_forma": {
+     "revenue": 32526.0,
+     "net_income": 4600.1705133333335,
+     "shares": 542.7,
+     "eps": 8.47645202383146
+    },
+    "accretion": {
+     "dollars": -5.859947976168542,
+     "percent": -0.4087461270729431,
+     "verdict": "DILUTIVE"
+    }
+   },
+   "2025": {
+    "year": 2025,
+    "basis": "gaap",
+    "standalone": {
+     "revenue": 28219.94,
+     "net_income": 8066.232096000001,
+     "shares": 541.0,
+     "eps": 14.909856000000001
+    },
+    "target": {
+     "revenue": 5707.0,
+     "nopat": 2410.0,
+     "depreciation_after_tax": 27.834537500000007,
+     "sbc_after_tax": 212.07821250000006,
+     "net_income": 2170.08725
+    },
+    "synergies": {
+     "pct_phased": 0.0,
+     "pretax": 0.0,
+     "after_tax": 0.0
+    },
+    "financing": {
+     "notes_balance": 24000.0,
+     "notes_interest": 1300.488,
+     "term_loan_balance": 4000.0,
+     "term_loan_interest": 262.0,
+     "total": 1562.488,
+     "after_tax": 1273.42772
+    },
+    "gaap_charges": {
+     "intangible_amortisation": 1959.0,
+     "inventory_stepup": 2233.3333333333335,
+     "total": 4192.333333333334,
+     "after_tax": 3668.291666666667
+    },
+    "pro_forma": {
+     "revenue": 33926.94,
+     "net_income": 5294.599959333334,
+     "shares": 542.7,
+     "eps": 9.756034566672808
+    },
+    "accretion": {
+     "dollars": -5.1538214333271934,
+     "percent": -0.34566540638133547,
+     "verdict": "DILUTIVE"
+    }
+   }
+  }
+ },
+ "breakeven_synergies": {
+  "nongaap": {
+   "2024": 0.0,
+   "2025": 0.0
+  },
+  "gaap": {
+   "2024": 3902.078241308795,
+   "2025": 3431.8759409406975
+  }
+ },
+ "accretion_deleveraged_2025": {
+  "year": 2025,
+  "basis": "nongaap",
+  "standalone": {
+   "revenue": 28219.94,
+   "net_income": 10532.6208,
+   "shares": 541.0,
+   "eps": 19.4688
+  },
+  "target": {
+   "revenue": 5707.0,
+   "nopat": 2410.0,
+   "depreciation_after_tax": 27.834537500000007,
+   "sbc_after_tax": 212.07821250000006,
+   "net_income": 2170.08725
+  },
+  "synergies": {
+   "pct_phased": 0.6,
+   "pretax": 300.0,
+   "after_tax": 244.49999999999997
+  },
+  "financing": {
+   "notes_balance": 18000.0,
+   "notes_interest": 975.366,
+   "term_loan_balance": 0.0,
+   "term_loan_interest": 0.0,
+   "total": 975.366,
+   "after_tax": 794.92329
+  },
+  "gaap_charges": null,
+  "pro_forma": {
+   "revenue": 33926.94,
+   "net_income": 12152.28476,
+   "shares": 542.7,
+   "eps": 22.392269688594066
+  },
+  "accretion": {
+   "dollars": 2.9234696885940643,
+   "percent": 0.15016178134215075,
+   "verdict": "ACCRETIVE"
+  }
+ },
+ "proforma_vs_actual": {
+  "rows": [
+   {
+    "metric": "FY2024 total revenue ($mm)",
+    "modelled": 32526.0,
+    "actual": 33424,
+    "diff_pct": -0.026866921972235502,
+    "note": "Pro forma = Amgen FY2023 guidance midpoint grown 3% + Horizon management's own 2024 projection of $5,128mm."
+   },
+   {
+    "metric": "FY2024 GAAP diluted EPS",
+    "modelled": 8.664170837172163,
+    "actual": 7.56,
+    "diff_pct": 0.14605434354129154,
+    "note": "Tests whether the purchase-accounting drag was sized correctly."
+   },
+   {
+    "metric": "FY2024 non-GAAP diluted EPS",
+    "modelled": 19.79337530864197,
+    "actual": 19.84,
+    "diff_pct": -0.002350034846674842,
+    "note": "Tests the accretion claim on Amgen's own guidance metric."
+   },
+   {
+    "metric": "FY2024 diluted shares (mm)",
+    "modelled": 542.7,
+    "actual": 541,
+    "diff_pct": 0.0031423290203327348,
+    "note": "All-cash deal, so essentially no share issuance."
+   },
+   {
+    "metric": "FY2024 interest expense, net ($mm)",
+    "modelled": null,
+    "actual": 3155,
+    "diff_pct": null,
+    "note": "Amgen consolidated, not directly comparable to the incremental-only figure of $1,562mm modelled here."
+   }
+  ],
+  "modelled_incremental_interest": 1562.488
+ },
+ "reality_adjusted_dcf": {
+  "projected_2024_sales": 5128.0,
+  "actual_2024_sales": 4173.0,
+  "delivery_ratio": 0.8137675507020281,
+  "shortfall": 0.1862324492979719,
+  "reality_adjusted_per_share": 101.77756437800126,
+  "by_terminal_growth": {
+   "-0.04": 92.91179435827499,
+   "-0.02": 101.77756437800126,
+   "-0.01": 107.56588096714928
+  },
+  "deal_price": 116.5,
+  "premium_to_reality_adjusted": 0.14465305504187254
+ },
+ "synergy_vs_premium": {
+  "fd_shares": 238.97366430214592,
+  "equity_paid": 27840.431891199998,
+  "equity_at_unaffected": 18821.565800437013,
+  "control_premium_paid": 9018.866090762986,
+  "premium_per_share": 37.739999999999995,
+  "pv_of_disclosed_synergies": {
+   "0.07": 5393.427217598542,
+   "0.08": 4671.017661179698,
+   "0.09": 4110.194030618448
+  },
+  "synergy_pv_per_share": {
+   "0.07": 22.56912799721467,
+   "0.08": 19.54616076553902,
+   "0.09": 17.199359781426505
+  },
+  "note": "Amgen disclosed cost synergies of AT LEAST $500mm pre-tax by FY2026 and quantified no revenue synergies. The comparison below is premium paid vs the PV of what was actually disclosed."
+ },
+ "price_vs_ranges": {
+  "deal_price": 116.5,
+  "unaffected_price": 78.76,
+  "last_pre_announcement_price": 97.29,
+  "premium_unaffected": 0.47917724733367173,
+  "premium_1day": 0.19745091993010577,
+  "methods": {
+   "DCF (standalone, management projections)": {
+    "low": 103.61780899107862,
+    "high": 144.90366512226745,
+    "position": "INSIDE the range, at the 31% percentile",
+    "percentile": 0.3120243157362966,
+    "kind": "standalone",
+    "premium_to_midpoint": -0.06245526334785467
+   },
+   "Trading comparables": {
+    "low": 62.31620234798599,
+    "high": 120.71654529654992,
+    "position": "INSIDE the range, at the 93% percentile",
+    "percentile": 0.9277993059002472,
+    "kind": "minority / standalone",
+    "premium_to_midpoint": 0.27299624246751986
+   },
+   "Precedent transactions (all methods)": {
+    "low": 57.17017389698013,
+    "high": 127.43368,
+    "position": "INSIDE the range, at the 84% percentile",
+    "percentile": 0.8443903441998879,
+    "kind": "control",
+    "premium_to_midpoint": 0.26216216553110416
+   },
+   "  \u21b3 EV/LTM Revenue (precedents)": {
+    "low": 81.54250100452727,
+    "high": 94.65192527547968,
+    "position": "ABOVE the range",
+    "percentile": null,
+    "kind": "control",
+    "premium_to_midpoint": 0.32240278491964336
+   },
+   "  \u21b3 EV/LTM EBITDA (precedents)": {
+    "low": 57.17017389698013,
+    "high": 61.29586912063139,
+    "position": "ABOVE the range",
+    "percentile": null,
+    "kind": "control",
+    "premium_to_midpoint": 0.9668083280654651
+   },
+   "  \u21b3 Premium paid to unaffected price": {
+    "low": 115.27313600000001,
+    "high": 127.43368,
+    "position": "INSIDE the range, at the 10% percentile",
+    "percentile": 0.10088890760150149,
+    "kind": "control",
+    "premium_to_midpoint": -0.03999399835561279
+   },
+   "  \u21b3 Trading comps \u2014 EV/LTM Revenue": {
+    "low": 71.67187567110437,
+    "high": 120.71654529654992,
+    "position": "INSIDE the range, at the 91% percentile",
+    "percentile": 0.9140264308282285,
+    "kind": "minority / standalone",
+    "premium_to_midpoint": 0.2110915970310583
+   },
+   "  \u21b3 Trading comps \u2014 EV/LTM EBITDA": {
+    "low": 62.31620234798599,
+    "high": 77.9317369579351,
+    "position": "ABOVE the range",
+    "percentile": null,
+    "kind": "minority / standalone",
+    "premium_to_midpoint": 0.6613434832133969
+   }
+  }
+ },
+ "football_field_bars": [
+  {
+   "label": "DCF \u2014 perpetuity growth (g -4% to -1%, WACC 8.1%-9.8%)",
+   "low": 103.61780899107862,
+   "high": 144.90366512226745,
+   "group": "STANDALONE"
+  },
+  {
+   "label": "DCF \u2014 exit multiple (6.0x-8.5x terminal EBITDA)",
+   "low": 107.27348586366543,
+   "high": 143.39465421169837,
+   "group": "STANDALONE"
+  },
+  {
+   "label": "DCF \u2014 reality-adjusted (plan haircut to actual FY2024 delivery)",
+   "low": 92.91179435827499,
+   "high": 107.56588096714928,
+   "group": "STANDALONE"
+  },
+  {
+   "label": "Trading comps \u2014 EV/LTM Revenue (p25-p75, n=6)",
+   "low": 71.67187567110437,
+   "high": 120.71654529654992,
+   "group": "MINORITY"
+  },
+  {
+   "label": "Trading comps \u2014 EV/LTM EBITDA (p25-p75, n=4)",
+   "low": 62.31620234798599,
+   "high": 77.9317369579351,
+   "group": "MINORITY"
+  },
+  {
+   "label": "Precedents \u2014 EV/LTM Revenue (p25-p75, n=4)",
+   "low": 81.54250100452727,
+   "high": 94.65192527547968,
+   "group": "CONTROL"
+  },
+  {
+   "label": "Precedents \u2014 EV/LTM EBITDA (p25-p75, n=3)",
+   "low": 57.17017389698013,
+   "high": 61.29586912063139,
+   "group": "CONTROL"
+  },
+  {
+   "label": "Precedents \u2014 Premium paid to unaffected price (p25-p75, n=6)",
+   "low": 115.27313600000001,
+   "high": 127.43368,
+   "group": "CONTROL"
+  },
+  {
+   "label": "52-week trading range (to 2022-11-29)",
+   "low": 57.84,
+   "high": 117.49,
+   "group": "REFERENCE"
+  },
+  {
+   "label": "Morgan Stanley DCF (disclosed) DEFM14A fairness opinion",
+   "low": 101.0,
+   "high": 133.0,
+   "group": "REFERENCE"
+  },
+  {
+   "label": "Morgan Stanley sum-of-parts (disclosed)",
+   "low": 102.0,
+   "high": 113.0,
+   "group": "REFERENCE"
+  }
+ ]
+}
